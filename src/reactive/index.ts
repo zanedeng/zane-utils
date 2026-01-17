@@ -2,6 +2,7 @@
 // 响应式数据相关的工具函数
 //==============================================================
 export * from './computed';
+export * from './constants';
 export * from './deepToRaw';
 export * from './markRaw';
 export * from './reactive';

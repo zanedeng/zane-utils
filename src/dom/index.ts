@@ -26,7 +26,6 @@ export * from './hasClass';
 export * from './isElement';
 export * from './isFocusable';
 export * from './isHiddenElement';
-export * from './isHTMLElement';
 export * from './isMouseEvent';
 export * from './isNodeList';
 export * from './isSelectable';
