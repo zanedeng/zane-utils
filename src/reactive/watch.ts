@@ -2,7 +2,7 @@ import { watchEffect } from './watchEffect';
 import { isRef } from './ref';
 import { isComputed } from './computed';
 import { WatchSource, UnwrapWatchSource, UnwrapWatchSources, WatchOptions } from './types';
-import { deepEqual } from '../equality/deepEqual';
+import { deepEqual } from '../object/deepEqual';
 import { deepClone } from '../object/deepClone';
 import { traverse } from './traverse';
 

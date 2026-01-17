@@ -3,7 +3,7 @@ import { reactive } from "./reactive";
 import { wrapMap } from "./wrapMap";
 import { wrapSet } from "./wrapSet";
 import { track, trigger } from "./watchEffect";
-import { deepEqual } from "../equality/deepEqual";
+import { deepEqual } from "../object/deepEqual";
 import { getPathConcat, setPathConcat } from "../cache/pathCache";
 import { wrapperCache } from "../internal/wrapperCache";
 import { globalSeen } from "../internal/globalSeen";

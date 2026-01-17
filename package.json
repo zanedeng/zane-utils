@@ -1,7 +1,7 @@
 {
   "name": "@zanejs/utils",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.0.1",
+  "description": "`@zanejs/utils` is a carefully curated TypeScript utility function library that aggregates high-frequency utility functions used in daily development. Designed with principles of zero dependencies, type safety, and high performance, this library helps developers improve efficiency and reduce repetitive code writing",
   "license": "MIT",
   "publishConfig": {
     "registry": "https://registry.npmjs.org",

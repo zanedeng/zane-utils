@@ -1,5 +1,5 @@
 import { getPathConcat, setPathConcat } from "../cache/pathCache";
-import { deepEqual } from "../equality/deepEqual";
+import { deepEqual } from "../object/deepEqual";
 import { globalSeen } from "../internal/globalSeen";
 import { isObject } from "../is/isObject";
 import { REACTIVE_FLAG_IS_REACTIVE, REACTIVE_FLAG_RAW, REACTIVE_FLAG_SKIP } from "./constants";

@@ -5,7 +5,7 @@ import { wrapSet } from "./wrapSet";
 import { track, trigger } from "./watchEffect";
 import { wrapperCache } from "../internal/wrapperCache";
 import { globalSeen } from "../internal/globalSeen";
-import { deepEqual } from "../equality/deepEqual";
+import { deepEqual } from "../object/deepEqual";
 import { getPathConcat, setPathConcat } from "../cache/pathCache";
 
 /**
