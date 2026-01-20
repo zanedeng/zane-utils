@@ -1,4 +1,5 @@
 export * from './array';
+export * from './async';
 export * from './base64';
 export * from './cache';
 export * from './color';
@@ -9,5 +10,4 @@ export * from './function';
 export * from './is';
 export * from './number';
 export * from './object';
-export * from './reactive';
 export * from './string';
